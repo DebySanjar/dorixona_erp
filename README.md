@@ -15,6 +15,7 @@ JavaFX da yaratilgan to'liq funksional dorixona sotuvlarini boshqarish tizimi.
 - Kategoriya, ishlab chiqaruvchi, narx, miqdor
 - Yaroqlilik muddati nazorati
 - Retsept talab qilish belgisi
+  
 
 ### 👥 Mijozlar Boshqaruvi
 - Mijoz ma'lumotlarini saqlash
@@ -38,6 +39,11 @@ JavaFX da yaratilgan to'liq funksional dorixona sotuvlarini boshqarish tizimi.
 - **Card-based Dashboard**: Zamonaviy va intuitiv interfeys
 - **Responsive**: Barcha ekran o'lchamlari uchun moslashgan
 - **Animatsiyalar**: Hover effektlari va shadow'lar
+
+  <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/444d71ca-d5dc-4d41-901a-731f0c3f174e" />
+  <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/806568b8-3ce4-476d-b417-54336cdc981a" />
+
+
 
 ## 🚀 Ishga Tushirish
 
@@ -109,18 +115,6 @@ src/
 4. **Mijozlar**: Mijoz ma'lumotlarini kiriting
 5. **Sotuvlar**: Sotuv amalga oshiring
 6. **Foydalanuvchilar**: Yangi foydalanuvchi qo'shing (faqat admin)
-
-## 🎯 Keyingi Yangilanishlar
-
-- [ ] Hisobotlar moduli
-- [ ] Excel export
-- [ ] Barcode scanner integratsiyasi
-- [ ] SMS xabarnomalar
-- [ ] Inventarizatsiya moduli
-
-## 📞 Aloqa
-
-Yordam yoki savol uchun: support@dorixona.uz
 
 ## 📄 Litsenziya
 
