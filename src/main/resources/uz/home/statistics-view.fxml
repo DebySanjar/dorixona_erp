@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="uz.home.controller.StatisticsController" styleClass="statistics-container">
+    
+    <top>
+        <HBox alignment="CENTER_LEFT" styleClass="header-bar">
+            <children>
+                <Button fx:id="backButton" styleClass="back-button" text="← Orqaga" onAction="#goBack">
+                    <font>
+                        <Font name="System Bold" size="14.0"/>
+                    </font>
+                </Button>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label styleClass="page-title" text="📊 STATISTIKA VA HISOBOTLAR">
+                    <font>
+                        <Font name="System Bold" size="20.0"/>
+                    </font>
+                </Label>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="refreshButton" styleClass="refresh-button" text="🔄 Yangilash" onAction="#refreshData">
+                    <font>
+                        <Font name="System Bold" size="12.0"/>
+                    </font>
+                </Button>
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="20.0" right="20.0" top="15.0"/>
+            </padding>
+        </HBox>
+    </top>
+    
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="statistics-scroll">
+            <content>
+                <VBox spacing="20" styleClass="statistics-content">
+                    <children>
+                        <!-- Umumiy statistika kartalar -->
+                        <HBox spacing="20" alignment="CENTER">
+                            <children>
+                                <VBox fx:id="totalSalesCard" styleClass="stat-card, sales-card" alignment="CENTER" prefWidth="250">
+                                    <children>
+                                        <Label styleClass="stat-icon" text="💰">
+                                            <font>
+                                                <Font size="40.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="totalSalesLabel" styleClass="stat-value" text="0">
+                                            <font>
+                                                <Font name="System Bold" size="28.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label styleClass="stat-title" text="Umumiy sotuvlar">
+                                            <font>
+                                                <Font name="System Bold" size="14.0"/>
+                                            </font>
+                                        </Label>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                                
+                                <VBox fx:id="totalMedicinesCard" styleClass="stat-card, medicine-card" alignment="CENTER" prefWidth="250">
+                                    <children>
+                                        <Label styleClass="stat-icon" text="💊">
+                                            <font>
+                                                <Font size="40.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="totalMedicinesLabel" styleClass="stat-value" text="0">
+                                            <font>
+                                                <Font name="System Bold" size="28.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label styleClass="stat-title" text="Jami dorilar">
+                                            <font>
+                                                <Font name="System Bold" size="14.0"/>
+                                            </font>
+                                        </Label>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                                
+                                <VBox fx:id="totalCustomersCard" styleClass="stat-card, customer-card" alignment="CENTER" prefWidth="250">
+                                    <children>
+                                        <Label styleClass="stat-icon" text="👥">
+                                            <font>
+                                                <Font size="40.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="totalCustomersLabel" styleClass="stat-value" text="0">
+                                            <font>
+                                                <Font name="System Bold" size="28.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label styleClass="stat-title" text="Jami mijozlar">
+                                            <font>
+                                                <Font name="System Bold" size="14.0"/>
+                                            </font>
+                                        </Label>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                                
+                                <VBox fx:id="todaySalesCard" styleClass="stat-card, today-card" alignment="CENTER" prefWidth="250">
+                                    <children>
+                                        <Label styleClass="stat-icon" text="📅">
+                                            <font>
+                                                <Font size="40.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label fx:id="todaySalesLabel" styleClass="stat-value" text="0">
+                                            <font>
+                                                <Font name="System Bold" size="28.0"/>
+                                            </font>
+                                        </Label>
+                                        <Label styleClass="stat-title" text="Bugungi sotuvlar">
+                                            <font>
+                                                <Font name="System Bold" size="14.0"/>
+                                            </font>
+                                        </Label>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        
+                        <!-- Grafiklar qismi -->
+                        <HBox spacing="20" alignment="CENTER">
+                            <children>
+                                <!-- Oylik sotuvlar grafigi -->
+                                <VBox styleClass="chart-container" prefWidth="600">
+                                    <children>
+                                        <Label styleClass="chart-title" text="Oylik sotuvlar dinamikasi">
+                                            <font>
+                                                <Font name="System Bold" size="16.0"/>
+                                            </font>
+                                        </Label>
+                                        <LineChart fx:id="monthlySalesChart" prefHeight="300" prefWidth="580" 
+                                                  animated="true" createSymbols="true" legendVisible="true">
+                                            <xAxis>
+                                                <CategoryAxis fx:id="monthAxis" label="Oylar" tickLabelFill="#333333"/>
+                                            </xAxis>
+                                            <yAxis>
+                                                <NumberAxis fx:id="salesAxis" label="Sotuvlar (so'm)" tickLabelFill="#333333"/>
+                                            </yAxis>
+                                        </LineChart>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                                
+                                <!-- Eng ko'p sotiladigan dorilar -->
+                                <VBox styleClass="chart-container" prefWidth="600">
+                                    <children>
+                                        <Label styleClass="chart-title" text="Eng ko'p sotiladigan dorilar">
+                                            <font>
+                                                <Font name="System Bold" size="16.0"/>
+                                            </font>
+                                        </Label>
+                                        <BarChart fx:id="topMedicinesChart" prefHeight="300" prefWidth="580"
+                                                 animated="true" barGap="3" categoryGap="10" legendVisible="true">
+                                            <xAxis>
+                                                <CategoryAxis fx:id="medicineAxis" label="Dorilar" tickLabelFill="#333333"
+                                                            tickLabelRotation="45"/>
+                                            </xAxis>
+                                            <yAxis>
+                                                <NumberAxis fx:id="quantityAxis" label="Sotilgan miqdor" tickLabelFill="#333333"/>
+                                            </yAxis>
+                                        </BarChart>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        
+                        <!-- Pie chart va haftalik statistika -->
+                        <HBox spacing="20" alignment="CENTER">
+                            <children>
+                                <!-- Kategoriya bo'yicha sotuvlar -->
+                                <VBox styleClass="chart-container" prefWidth="600">
+                                    <children>
+                                        <Label styleClass="chart-title" text="Kategoriya bo'yicha sotuvlar">
+                                            <font>
+                                                <Font name="System Bold" size="16.0"/>
+                                            </font>
+                                        </Label>
+                                        <PieChart fx:id="categorySalesChart" prefHeight="300" prefWidth="580"
+                                                 animated="true" clockwise="true" labelLineLength="20" 
+                                                 labelsVisible="true" legendVisible="true" startAngle="90"/>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                                
+                                <!-- Haftalik sotuvlar -->
+                                <VBox styleClass="chart-container" prefWidth="600">
+                                    <children>
+                                        <Label styleClass="chart-title" text="Haftalik sotuvlar">
+                                            <font>
+                                                <Font name="System Bold" size="16.0"/>
+                                            </font>
+                                        </Label>
+                                        <AreaChart fx:id="weeklySalesChart" prefHeight="300" prefWidth="580"
+                                                  animated="true" createSymbols="true" legendVisible="true">
+                                            <xAxis>
+                                                <CategoryAxis fx:id="weekAxis" label="Kunlar" tickLabelFill="#333333"/>
+                                            </xAxis>
+                                            <yAxis>
+                                                <NumberAxis fx:id="weekSalesAxis" label="Sotuvlar (so'm)" tickLabelFill="#333333"/>
+                                            </yAxis>
+                                        </AreaChart>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                                    </padding>
+                                </VBox>
+                            </children>
+                        </HBox>
+                        
+                        <!-- Batafsil hisobotlar jadvali -->
+                        <VBox styleClass="table-container">
+                            <children>
+                                <HBox alignment="CENTER_LEFT" spacing="20">
+                                    <children>
+                                        <Label styleClass="table-title" text="Batafsil sotuvlar hisoboti">
+                                            <font>
+                                                <Font name="System Bold" size="16.0"/>
+                                            </font>
+                                        </Label>
+                                        <Region HBox.hgrow="ALWAYS"/>
+                                        <DatePicker fx:id="fromDatePicker" promptText="Boshlanish sanasi"/>
+                                        <DatePicker fx:id="toDatePicker" promptText="Tugash sanasi"/>
+                                        <Button fx:id="filterButton" styleClass="filter-button" text="Filtrlash" onAction="#filterSales">
+                                            <font>
+                                                <Font name="System Bold" size="12.0"/>
+                                            </font>
+                                        </Button>
+                                    </children>
+                                </HBox>
+                                
+                                <TableView fx:id="salesReportTable" prefHeight="300">
+                                    <columns>
+                                        <TableColumn fx:id="dateColumn" text="Sana" prefWidth="120"/>
+                                        <TableColumn fx:id="medicineNameColumn" text="Dori nomi" prefWidth="200"/>
+                                        <TableColumn fx:id="customerNameColumn" text="Mijoz" prefWidth="150"/>
+                                        <TableColumn fx:id="quantityColumn" text="Miqdor" prefWidth="80"/>
+                                        <TableColumn fx:id="priceColumn" text="Narx" prefWidth="100"/>
+                                        <TableColumn fx:id="totalColumn" text="Jami" prefWidth="120"/>
+                                    </columns>
+                                </TableView>
+                            </children>
+                            <padding>
+                                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                            </padding>
+                        </VBox>
+                    </children>
+                    <padding>
+                        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0"/>
+                    </padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+</BorderPane>

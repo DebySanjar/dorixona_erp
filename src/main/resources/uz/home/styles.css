@@ -1,0 +1,859 @@
+/* ============================================
+   DORIXONA BOSHQARUV TIZIMI - STYLES
+   ============================================ */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #1a1a2e;
+}
+
+
+
+
+
+/* ============================================
+   LOGIN SAHIFASI
+   ============================================ */
+.login-container {
+    -fx-background-color: rgba(255, 255, 255, 0.98);
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 25, 0, 0, 8);
+    -fx-border-color: #e91e63;
+    -fx-border-width: 3px;
+    -fx-border-radius: 20px;
+}
+
+.login-title {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.login-field {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #e91e63;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px;
+    -fx-font-size: 14px;
+}
+
+.login-field:focused {
+    -fx-border-color: #2196f3;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.3), 8, 0, 0, 0);
+}
+
+.login-button {
+    -fx-background-color: #e91e63;
+    -fx-text-fill: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 14px 20px;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.4), 10, 0, 0, 3);
+}
+
+.login-button:hover {
+    -fx-background-color: #c2185b;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.6), 15, 0, 0, 5);
+}
+
+.error-label {
+    -fx-text-fill: #f44336;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.info-label {
+    -fx-text-fill: #666666;
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+}
+
+/* ============================================
+   ASOSIY OYNA
+   ============================================ */
+.main-container {
+    -fx-background-image: url('../../images/bg.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.header-bar {
+    -fx-background-color: rgba(26, 26, 46, 0.95);
+    -fx-border-color: #e91e63;
+    -fx-border-width: 0 0 3px 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0, 0, 3);
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.welcome-label {
+    -fx-text-fill: #e91e63;
+    -fx-font-weight: bold;
+}
+
+.content-area {
+    -fx-background-color: transparent;
+}
+
+.back-button {
+    -fx-background-color: #2196f3;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: #1976d2;
+}
+
+/* ============================================
+   DASHBOARD CARDS - MODERN ANIMATIONS
+   ============================================ */
+.dashboard-grid {
+    -fx-background-color: transparent;
+}
+
+.dashboard-card {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 25px;
+    -fx-cursor: hand;
+    -fx-min-height: 200px;
+    -fx-border-radius: 25px;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 8);
+    -fx-opacity: 0.95;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+}
+
+.dashboard-card:hover {
+    -fx-translate-y: -15;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 35, 0, 0, 15),
+    innershadow(gaussian, rgba(255, 255, 255, 0.2), 10, 0, 0, 0);
+    -fx-opacity: 1.0;
+}
+
+/* Card-specific borders and gradients */
+.card-medicine {
+    -fx-border-color: #e91e63;
+    -fx-background-color: rgba(233, 30, 99, 0.12);
+}
+
+.card-medicine:hover {
+    -fx-background-color: rgba(233, 30, 99, 0.25);
+    -fx-border-color: #ff4081;
+    -fx-border-width: 3px;
+}
+
+.card-customer {
+    -fx-border-color: #2196f3;
+    -fx-background-color: rgba(33, 150, 243, 0.12);
+}
+
+.card-customer:hover {
+    -fx-background-color: rgba(33, 150, 243, 0.25);
+    -fx-border-color: #42a5f5;
+    -fx-border-width: 3px;
+}
+
+.card-sales {
+    -fx-border-color: #4caf50;
+    -fx-background-color: rgba(76, 175, 80, 0.12);
+}
+
+.card-sales:hover {
+    -fx-background-color: rgba(76, 175, 80, 0.25);
+    -fx-border-color: #66bb6a;
+    -fx-border-width: 3px;
+}
+
+.card-user {
+    -fx-border-color: #9c27b0;
+    -fx-background-color: rgba(156, 39, 176, 0.12);
+}
+
+.card-user:hover {
+    -fx-background-color: rgba(156, 39, 176, 0.25);
+    -fx-border-color: #ba68c8;
+    -fx-border-width: 3px;
+}
+
+.card-help {
+    -fx-border-color: #ff9800;
+    -fx-background-color: rgba(255, 152, 0, 0.12);
+}
+
+.card-help:hover {
+    -fx-background-color: rgba(255, 152, 0, 0.25);
+    -fx-border-color: #ffb74d;
+    -fx-border-width: 3px;
+}
+
+.card-logout {
+    -fx-border-color: #f44336;
+    -fx-background-color: rgba(244, 67, 54, 0.12);
+}
+
+.card-logout:hover {
+    -fx-background-color: rgba(244, 67, 54, 0.25);
+    -fx-border-color: #ef5350;
+    -fx-border-width: 3px;
+}
+
+.card-icon {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 3);
+}
+
+.dashboard-card:hover .card-icon {
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 15, 0, 0, 0);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.card-title {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 5, 0, 0, 2);
+}
+
+.card-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-style: italic;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 3, 0, 0, 1);
+}
+
+.dashboard-card:hover .card-title {
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.3), 8, 0, 0, 0);
+}
+
+/* ============================================
+   JADVALLAR
+   ============================================ */
+.table-view {
+    -fx-background-color: rgba(255, 255, 255, 0.98);
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 12, 0, 0, 4);
+}
+
+.table-view .column-header {
+    -fx-background-color: #1a1a2e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-border-color: #e91e63;
+    -fx-border-width: 0 1px 2px 0;
+    -fx-padding: 12px;
+}
+
+.table-view .table-cell {
+    -fx-border-color: #f0f0f0;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 10px;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: rgba(233, 30, 99, 0.2);
+    -fx-text-fill: #1a1a2e;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: rgba(33, 150, 243, 0.1);
+}
+
+/* ============================================
+   TUGMALAR
+   ============================================ */
+.button {
+    -fx-background-color: #2196f3;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 18px;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.3), 8, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #1976d2;
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.5), 12, 0, 0, 4);
+}
+
+.button-primary {
+    -fx-background-color: #e91e63;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.3), 8, 0, 0, 2);
+}
+
+.button-primary:hover {
+    -fx-background-color: #c2185b;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.5), 12, 0, 0, 4);
+}
+
+.button-success {
+    -fx-background-color: #4caf50;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.3), 8, 0, 0, 2);
+}
+
+.button-success:hover {
+    -fx-background-color: #388e3c;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.5), 12, 0, 0, 4);
+}
+
+.button-danger {
+    -fx-background-color: #f44336;
+    -fx-effect: dropshadow(gaussian, rgba(244, 67, 54, 0.3), 8, 0, 0, 2);
+}
+
+.button-danger:hover {
+    -fx-background-color: #d32f2f;
+    -fx-effect: dropshadow(gaussian, rgba(244, 67, 54, 0.5), 12, 0, 0, 4);
+}
+
+/* ============================================
+   MATN MAYDONLARI
+   ============================================ */
+.text-field, .text-area, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .text-area:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #2196f3;
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.3), 8, 0, 0, 0);
+}
+
+.search-field {
+    -fx-background-color: white;
+    -fx-border-color: #e91e63;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-padding: 12px 20px;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.2), 8, 0, 0, 2);
+}
+
+.search-field:focused {
+    -fx-border-color: #2196f3;
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.4), 10, 0, 0, 3);
+}
+
+/* ============================================
+   TOOLBAR
+   ============================================ */
+.toolbar {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 2px 0;
+    -fx-padding: 15px;
+    -fx-spacing: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 8, 0, 0, 2);
+}
+
+/* ============================================
+   DIALOG VA ALERT
+   ============================================ */
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-border-color: #e91e63;
+    -fx-border-width: 3px;
+    -fx-border-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 25, 0, 0, 10);
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: #1a1a2e;
+    -fx-background-radius: 12px 12px 0 0;
+}
+
+.dialog-pane > .header-panel > .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
+
+.dialog-pane > .content {
+    -fx-padding: 20px;
+}
+
+.dialog-pane > .button-bar > .container {
+    -fx-padding: 15px;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.dialog-pane .text-field,
+.dialog-pane .text-area,
+.dialog-pane .combo-box,
+.dialog-pane .date-picker,
+.dialog-pane .password-field {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-size: 13px;
+}
+
+.dialog-pane .text-field:focused,
+.dialog-pane .text-area:focused,
+.dialog-pane .combo-box:focused,
+.dialog-pane .date-picker:focused,
+.dialog-pane .password-field:focused {
+    -fx-border-color: #2196f3;
+    -fx-background-color: white;
+}
+
+.dialog-pane .button {
+    -fx-min-width: 100px;
+    -fx-padding: 10px 20px;
+}
+
+.alert {
+    -fx-background-color: white;
+}
+
+.alert > .header-panel {
+    -fx-background-color: #2196f3;
+}
+
+.alert > .header-panel > .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ============================================
+   SCROLL BAR
+   ============================================ */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #e91e63;
+    -fx-background-radius: 10px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #c2185b;
+}
+
+/* ============================================
+   LABELS
+   ============================================ */
+.page-title {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-weight: bold;
+}
+
+.form-label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.status-active {
+    -fx-text-fill: #4caf50;
+    -fx-font-weight: bold;
+}
+
+.status-inactive {
+    -fx-text-fill: #f44336;
+    -fx-font-weight: bold;
+}
+
+.status-warning {
+    -fx-text-fill: #ff9800;
+    -fx-font-weight: bold;
+}
+
+/* ============================================
+   STATISTIKA SAHIFASI
+   ============================================ */
+.statistics-container {
+    -fx-background-image: url('../../images/bg.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.statistics-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.statistics-content {
+    -fx-background-color: transparent;
+}
+
+.refresh-button {
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.3), 8, 0, 0, 2);
+}
+
+.refresh-button:hover {
+    -fx-background-color: #388e3c;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.5), 12, 0, 0, 4);
+}
+
+/* Statistika kartalar */
+.stat-card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 3px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 15, 0, 0, 5);
+    -fx-cursor: hand;
+}
+
+.stat-card:hover {
+    -fx-translate-y: -8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 25, 0, 0, 10);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.sales-card {
+    -fx-border-color: #4caf50;
+}
+
+.sales-card:hover {
+    -fx-background-color: rgba(76, 175, 80, 0.1);
+}
+
+.medicine-card {
+    -fx-border-color: #e91e63;
+}
+
+.medicine-card:hover {
+    -fx-background-color: rgba(233, 30, 99, 0.1);
+}
+
+.customer-card {
+    -fx-border-color: #2196f3;
+}
+
+.customer-card:hover {
+    -fx-background-color: rgba(33, 150, 243, 0.1);
+}
+
+.today-card {
+    -fx-border-color: #ff9800;
+}
+
+.today-card:hover {
+    -fx-background-color: rgba(255, 152, 0, 0.1);
+}
+
+.stat-icon {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 3);
+}
+
+.stat-value {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+.stat-title {
+    -fx-text-fill: #666666;
+    -fx-font-weight: bold;
+}
+
+/* Grafik konteynerlar */
+.chart-container {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, 5);
+}
+
+.chart-container:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 20, 0, 0, 8);
+    -fx-translate-y: -3;
+}
+
+.chart-title {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+}
+
+/* Grafiklar */
+.chart {
+    -fx-background-color: white;
+    -fx-padding: 15px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.chart-plot-background {
+    -fx-background-color: #fafafa;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #e0e0e0;
+    -fx-stroke-width: 1;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #e0e0e0;
+    -fx-stroke-width: 1;
+}
+
+.chart-alternative-row-fill {
+    -fx-fill: rgba(33, 150, 243, 0.05);
+}
+
+.chart-legend {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+}
+
+/* Chart matnlari */
+.chart-title {
+    -fx-text-fill: #1a1a2e !important;
+    -fx-font-weight: bold !important;
+    -fx-font-size: 16px !important;
+}
+
+.axis-label {
+    -fx-text-fill: #333333 !important;
+    -fx-font-weight: bold !important;
+    -fx-font-size: 12px !important;
+}
+
+.axis-tick-mark {
+    -fx-stroke: #666666;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #333333 !important;
+    -fx-font-size: 12px !important;
+}
+
+.chart-legend-item-symbol {
+    -fx-padding: 4px;
+}
+
+/* Line Chart */
+.chart-line-symbol {
+    -fx-background-color: #e91e63;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.4), 4, 0, 0, 0);
+}
+
+.chart-series-line {
+    -fx-stroke: #e91e63;
+    -fx-stroke-width: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(233, 30, 99, 0.3), 3, 0, 0, 0);
+}
+
+/* Bar Chart ranglar */
+.default-color0.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #2196f3, #1565c0);
+    -fx-effect: dropshadow(gaussian, rgba(33, 150, 243, 0.3), 4, 0, 0, 2);
+}
+
+.default-color1.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #4caf50, #2e7d32);
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.3), 4, 0, 0, 2);
+}
+
+.default-color2.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #ff9800, #e65100);
+    -fx-effect: dropshadow(gaussian, rgba(255, 152, 0, 0.3), 4, 0, 0, 2);
+}
+
+.default-color3.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #9c27b0, #6a1b9a);
+    -fx-effect: dropshadow(gaussian, rgba(156, 39, 176, 0.3), 4, 0, 0, 2);
+}
+
+.default-color4.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #f44336, #c62828);
+    -fx-effect: dropshadow(gaussian, rgba(244, 67, 54, 0.3), 4, 0, 0, 2);
+}
+
+.default-color5.chart-bar {
+    -fx-bar-fill: linear-gradient(to bottom, #00bcd4, #00838f);
+    -fx-effect: dropshadow(gaussian, rgba(0, 188, 212, 0.3), 4, 0, 0, 2);
+}
+
+/* Pie Chart */
+.chart-pie-label {
+    -fx-fill: #1a1a2e !important;
+    -fx-font-weight: bold !important;
+    -fx-font-size: 13px !important;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.8), 2, 0, 0, 0);
+}
+
+.chart-pie-label-line {
+    -fx-stroke: #333333;
+    -fx-stroke-width: 2;
+}
+
+/* Pie Chart ranglar */
+.default-color0.chart-pie {
+    -fx-pie-color: #2196f3;
+}
+
+.default-color1.chart-pie {
+    -fx-pie-color: #4caf50;
+}
+
+.default-color2.chart-pie {
+    -fx-pie-color: #ff9800;
+}
+
+.default-color3.chart-pie {
+    -fx-pie-color: #9c27b0;
+}
+
+.default-color4.chart-pie {
+    -fx-pie-color: #f44336;
+}
+
+.default-color5.chart-pie {
+    -fx-pie-color: #00bcd4;
+}
+
+/* Area Chart */
+.default-color0.chart-area-symbol {
+    -fx-background-color: #e91e63;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px;
+}
+
+.default-color0.chart-series-area-line {
+    -fx-stroke: #e91e63;
+    -fx-stroke-width: 3px;
+}
+
+.default-color0.chart-series-area-fill {
+    -fx-fill: linear-gradient(to bottom, rgba(233, 30, 99, 0.7), rgba(233, 30, 99, 0.1));
+}
+
+/* Jadval konteyner */
+.table-container {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 15px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 12, 0, 0, 4);
+}
+
+.table-title {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-weight: bold;
+}
+
+.filter-button {
+    -fx-background-color: #9c27b0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(156, 39, 176, 0.3), 8, 0, 0, 2);
+}
+
+.filter-button:hover {
+    -fx-background-color: #7b1fa2;
+    -fx-effect: dropshadow(gaussian, rgba(156, 39, 176, 0.5), 12, 0, 0, 4);
+}
+
+/* Statistika kartasi */
+.card-statistics {
+    -fx-border-color: #9c27b0;
+    -fx-background-color: rgba(156, 39, 176, 0.12);
+}
+
+.card-statistics:hover {
+    -fx-background-color: rgba(156, 39, 176, 0.25);
+    -fx-border-color: #ba68c8;
+    -fx-border-width: 3px;
+}
+
+/* Yordam va chiqish tugmalari */
+.help-button {
+    -fx-background-color: #ff9800;
+    -fx-text-fill: white;
+    -fx-background-radius: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 152, 0, 0.3), 8, 0, 0, 2);
+}
+
+.help-button:hover {
+    -fx-background-color: #f57c00;
+    -fx-effect: dropshadow(gaussian, rgba(255, 152, 0, 0.5), 12, 0, 0, 4);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.logout-button {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-background-radius: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(244, 67, 54, 0.3), 8, 0, 0, 2);
+}
+
+.logout-button:hover {
+    -fx-background-color: #d32f2f;
+    -fx-effect: dropshadow(gaussian, rgba(244, 67, 54, 0.5), 12, 0, 0, 4);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

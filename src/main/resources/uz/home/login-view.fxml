@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="uz.home.controller.LoginController">
+    <center>
+        <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+              prefHeight="400.0" prefWidth="350.0" spacing="20.0" styleClass="login-container">
+            <children>
+                <ImageView fitHeight="80.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../images/pharmacy-icon.png"/>
+                    </image>
+                </ImageView>
+                <Label styleClass="login-title" text="DORIXONA TIZIMI">
+                    <font>
+                        <Font name="System Bold" size="24.0"/>
+                    </font>
+                </Label>
+                <VBox spacing="15.0">
+                    <children>
+                        <VBox spacing="5.0">
+                            <children>
+                                <Label styleClass="field-label" text="Foydalanuvchi nomi:"/>
+                                <TextField fx:id="usernameField" promptText="Foydalanuvchi nomini kiriting"
+                                           styleClass="login-field"/>
+                            </children>
+                        </VBox>
+                        <VBox spacing="5.0">
+                            <children>
+                                <Label styleClass="field-label" text="Parol:"/>
+                                <PasswordField fx:id="passwordField" promptText="Parolni kiriting"
+                                               styleClass="login-field"/>
+                            </children>
+                        </VBox>
+                        <Label fx:id="errorLabel" styleClass="error-label" text="Xatolik yuz berdi!" visible="false"/>
+                        <Button fx:id="loginButton" maxWidth="1.7976931348623157E308" styleClass="login-button"
+                                text="KIRISH">
+                            <font>
+                                <Font name="System Bold" size="14.0"/>
+                            </font>
+                        </Button>
+                    </children>
+                    <padding>
+                        <Insets bottom="10.0" left="20.0" right="20.0" top="10.0"/>
+                    </padding>
+                </VBox>
+            </children>
+            <padding>
+                <Insets bottom="30.0" left="30.0" right="30.0" top="30.0"/>
+            </padding>
+        </VBox>
+    </center>
+</BorderPane>
